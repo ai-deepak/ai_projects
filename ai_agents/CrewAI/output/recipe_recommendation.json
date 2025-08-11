@@ -1,0 +1,41 @@
+{
+    "recipes": [
+        {
+            "recipe_name": "Eggplant Parmesan For Two",
+            "ingredients": [
+                {
+                    "item_name": "Eggplant",
+                    "quantity": "1",
+                    "unit": "lb"
+                },
+                {
+                    "item_name": "BH Fresh Mozzarella Balls",
+                    "quantity": "4",
+                    "unit": "t F"
+                },
+                {
+                    "item_name": "Onions Jumbo White",
+                    "quantity": "1",
+                    "unit": "lb"
+                },
+                {
+                    "item_name": "Potatoes Russet",
+                    "quantity": "1",
+                    "unit": "lb"
+                }
+            ],
+            "steps": [
+                "Preheat the oven to 375°F (190°C).",
+                "Slice the eggplant into 1/2-inch thick rounds and sprinkle with salt. Let sit for about 30 minutes to draw out moisture.",
+                "Rinse and pat dry the eggplant slices.",
+                "In a skillet, heat some olive oil over medium heat. Add sliced onions and sauté until soft and translucent.",
+                "Layer the eggplant, sautéed onions, and mozzarella balls in a small baking dish.",
+                "Bake in the preheated oven for about 25-30 minutes, until the cheese is melted and bubbly.",
+                "Meanwhile, wash and dice the potatoes into small cubes. Boil them in salted water until tender, about 10-15 minutes.",
+                "Serve the eggplant parmesan with a side of boiled potatoes."
+            ],
+            "source": "https://www.americastestkitchen.com/recipes/eggplant-parmesan-for-two"
+        }
+    ],
+    "restock_recommendations": []
+}
